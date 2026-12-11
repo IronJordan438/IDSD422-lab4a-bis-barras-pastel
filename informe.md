@@ -91,4 +91,4 @@ La **Costa** vende más por día (**$2,212.36/día** frente a **$1,588.05/día**
 - [x] El pastel de sucursal tiene un diagnóstico.
 - [x] Cada gráfico tiene 2–3 líneas de interpretación con cifras.
 - [x] El código corre desde la raíz del repositorio.
-- [] Los gráficos están guardados en `figuras/`.
+- [x] Los gráficos están guardados en `figuras/`.
